@@ -1,3 +1,5 @@
+![](https://github.com/awantik/pyspark-tutorial/blob/master/zekeLabs_Logo.png)
+
 ### Execution process
 * Any Spark application spins off a single driver process (that can contain multiple jobs) on the master node that then directs executor processes (that contain multiple tasks) distributed to a number of worker nodes.
 * The driver process determines the number and the composition of the task processes directed to the executor nodes based on the graph generated for the given job. Note, that any worker node can execute tasks from a number of different jobs.

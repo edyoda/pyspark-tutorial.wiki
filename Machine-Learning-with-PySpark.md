@@ -1,3 +1,5 @@
+![](https://github.com/awantik/pyspark-tutorial/blob/master/zekeLabs_Logo.png)
+
 **Goal - Make Practical Machine Learning Scalable & Easy**
 
 * ML Algorithms: common learning algorithms such as classification, regression, clustering, and collaborative filtering

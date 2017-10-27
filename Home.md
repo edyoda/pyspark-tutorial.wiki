@@ -1,12 +1,6 @@
 
 Course Details [PySpark Course Details](http://zekelabs.com/courses/big-data-with-pyspark-training/)
 
-### What is PySpark ?
-* Many data processing people already use python. Computing power limits their scale. PySpark comes as a saviour. Cut down coffee time.
-* Unlike in 1.6, 2.X version of Spark provides computation power same as Scala.
-* Python an easier language to learn & huge community support.
-* APIs similar to Pandas & scikit-learn. Thus, low entry level barrier.
-
 ***
 
 ### Why Spark ?
@@ -17,6 +11,15 @@ Course Details [PySpark Course Details](http://zekelabs.com/courses/big-data-wit
 
 
 ***
+
+### What is PySpark ?
+* Many data processing people already use python. Computing power limits their scale. PySpark comes as a saviour. Cut down coffee time.
+* Unlike in 1.6, 2.X version of Spark provides computation power same as Scala.
+* Python an easier language to learn & huge community support.
+* APIs similar to Pandas & scikit-learn. Thus, low entry level barrier.
+
+***
+
 ### What all can you do using Spark ?
 * Components of Spark
 

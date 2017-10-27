@@ -4,7 +4,7 @@ Course Details [PySpark Course Details](http://zekelabs.com/courses/big-data-wit
 ***
 
 ### Why Spark ?
-* Apache Spark is a fast and general engine for large-scale and distributed data processing
+* Apache Spark is a fast distributed computing framework abstracting internal details from developer.
 * Comparing with Hadoop Map-Reduce.
 
 ![performance](https://spark.apache.org/images/logistic-regression.png)

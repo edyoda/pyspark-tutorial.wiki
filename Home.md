@@ -16,3 +16,7 @@ Course Details [PySpark Course Details](http://zekelabs.com/courses/big-data-wit
 ![Components](https://spark.apache.org/images/spark-stack.png)
 
 ***
+* Runs everywhere
+https://spark.apache.org/images/spark-runs-everywhere.png
+
+***

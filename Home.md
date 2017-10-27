@@ -4,14 +4,14 @@ Course Details [PySpark Course Details](http://zekelabs.com/courses/big-data-wit
 ***
 
 
-**Apache Spark is a fast and general engine for large-scale data processing. **
-**Comparing with Hadoop Map-Reduce.**
+* Apache Spark is a fast and general engine for large-scale data processing
+* Comparing with Hadoop Map-Reduce.
 
 ![performance](https://spark.apache.org/images/logistic-regression.png)
 
 
 ***
-**Components of Spark**
+* Components of Spark
 
 ![Components](https://spark.apache.org/images/spark-stack.png)
 

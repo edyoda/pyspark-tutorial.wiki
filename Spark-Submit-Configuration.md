@@ -7,7 +7,7 @@
 
 * deploy-mode: Parameter that allows you to decide whether to launch the Spark driver process locally (using client) or on one of the worker machines inside the cluster (using the cluster option). The default for this parameter is client. 
 
-* --name: Name of your application. Note that if you specified the name of your app programmatically when creating SparkSession (we will get to that in the next section) then the parameter from the command line will be overridden. We will explain the precedence of parameters shortly when discussing the --conf parameter.
+* --name: Name of your application. Note that if you specified the name of your app programmatically when creating SparkSession  then the parameter from the command line will be overridden. We will explain the precedence of parameters shortly when discussing the --conf parameter.
 * --py-files: Comma-delimited list of .py, .egg or .zip files to include for Python apps. These files will be delivered to each executor for use. Later in this chapter we will show you how to package your code into a module.
 * --files: Command gives a comma-delimited list of files that will also be delivered to each executor to use.
 * --conf: Parameter to change a configuration of your app dynamically from the command line. The syntax is <Spark property>=<value for the property>. For example, you can pass --conf spark.local.dir=/home/SparkTemp/ or --conf spark.app.name=learningPySpark; the latter would be an equivalent of submitting the --name property as explained previously.

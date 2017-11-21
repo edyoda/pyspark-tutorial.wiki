@@ -1,10 +1,10 @@
 1. Create Project directory
 2. Copy launch_spark_submit script here ( Required if notebook also running on same spark )
 
-#!/bin/bash
-unset PYSPARK_DRIVER_PYTHON
-spark-submit $*
-export PYSPARK_DRIVER_PYTHON=jupyter
+    #!/bin/bash
+    unset PYSPARK_DRIVER_PYTHON
+    spark-submit $*
+    export PYSPARK_DRIVER_PYTHON=jupyter
 
 3. Now create entry program entry.py with '__main__'
 4. create another dir 'additionalCode'
@@ -12,7 +12,7 @@ export PYSPARK_DRIVER_PYTHON=jupyter
 6. Create setup.py
 from setuptools import setup
 
-setup(
+    setup(
     name='PySparkUtilities',
     version='0.1dev',
     packages=['utilities'],
@@ -21,7 +21,7 @@ setup(
         Attribution-Noncommercial-Share Alike license''',
     long_description='''
         An example of how to package code for PySpark'''
-)
+    )
 
 7. mkdir utilities
 8. Copy modules inside it

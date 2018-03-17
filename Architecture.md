@@ -1,3 +1,5 @@
+![](https://www.safaribooksonline.com/library/view/spark-the-definitive/9781491912201/assets/spdg_0101.png)
+
 ![spark-arch](https://www.safaribooksonline.com/library/view/learning-pyspark/9781786463708/graphics/B05793_01_05.jpg)
 
 The three overriding themes of the Apache Spark 2.0 release surround performance enhancements (via Tungsten Phase 2), the introduction of structured streaming, and unifying Datasets and DataFrames.

@@ -12,3 +12,15 @@
 ### Execution Modes
 * Cluster Mode
 ![](https://www.safaribooksonline.com/library/view/spark-the-definitive/9781491912201/assets/spdg_1502.png)
+
+* Client Mode
+![](https://www.safaribooksonline.com/library/view/spark-the-definitive/9781491912201/assets/spdg_1503.png)
+
+* Local Mode
+
+## Life Cycle of Spark Application
+* Client Request
+![](https://www.safaribooksonline.com/library/view/spark-the-definitive/9781491912201/assets/spdg_1504.png)
+
+* Launch
+![](https://www.safaribooksonline.com/library/view/spark-the-definitive/9781491912201/assets/spdg_1505.png)

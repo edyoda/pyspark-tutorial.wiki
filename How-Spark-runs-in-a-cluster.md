@@ -3,6 +3,7 @@
 - Low level execution properties
 - Requirements for running spark application
 
+### Components
 * Driver
 * Executor
 * Cluster Manager

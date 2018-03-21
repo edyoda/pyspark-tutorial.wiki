@@ -28,3 +28,6 @@
 
 * Execution
 ![](https://www.safaribooksonline.com/library/view/spark-the-definitive/9781491912201/assets/spdg_1506.png)
+
+* Completion
+![](https://www.safaribooksonline.com/library/view/spark-the-definitive/9781491912201/assets/spdg_1507.png)

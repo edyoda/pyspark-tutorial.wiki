@@ -2,6 +2,9 @@
 * sudo add-apt-repository ppa:webupd8team/java
 * sudo apt update; sudo apt install oracle-java8-installer
 
+#### bashrc
+* export SPARK_HOME=/home/awantik/packages/spark-2.4.0-bin-hadoop2.7
+* export PATH=$SPARK_HOME/bin:$PATH
 
 1. Create Project directory
 2. Copy launch_spark_submit script here ( Required if notebook also running on same spark )

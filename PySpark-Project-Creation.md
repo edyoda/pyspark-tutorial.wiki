@@ -1,6 +1,6 @@
 #### Java Installation
-sudo add-apt-repository ppa:webupd8team/java
-sudo apt update; sudo apt install oracle-java8-installer
+* sudo add-apt-repository ppa:webupd8team/java
+* sudo apt update; sudo apt install oracle-java8-installer
 
 
 1. Create Project directory

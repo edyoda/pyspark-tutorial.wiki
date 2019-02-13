@@ -15,9 +15,9 @@
     `export PYSPARK_DRIVER_PYTHON=jupyter`
 
 3. Now create entry program entry.py with '__main__'
-from pyspark.sql import SparkSession
+`from pyspark.sql import SparkSession`
 
-import argparse
+`import argparse`
 
 `if __name__ == '__main__':`
     `spark = SparkSession.builder.appName('PySpark-App').getOrCreate()`

@@ -15,6 +15,17 @@
     `export PYSPARK_DRIVER_PYTHON=jupyter`
 
 3. Now create entry program entry.py with '__main__'
+from pyspark.sql import SparkSession
+
+import argparse
+
+if __name__ == '__main__':
+    spark = SparkSession.builder.appName('PySpark-App').getOrCreate()
+    print('Session created')
+    emp_data = spark.read.csv('/home/awantik/Downloads/HR_comma_sep.csv',inferSchema=True,header=True)
+    print (emp_data.count())
+
+
 4. create another dir 'additionalCode'
 5. cd additionalCode
 6. Create setup.py

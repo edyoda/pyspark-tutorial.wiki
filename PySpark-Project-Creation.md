@@ -22,7 +22,7 @@
 `if __name__ == '__main__':`
     `spark = SparkSession.builder.appName('PySpark-App').getOrCreate()`
     `print('Session created')`
-    `emp_data = spark.read.csv('/home/awantik/Downloads/HR_comma_sep.csv',inferSchema=True,header=True)`
+    `emp_data = spark.read.csv('~/Downloads/HR_comma_sep.csv',inferSchema=True,header=True)`
     `print (emp_data.count())`
 
 

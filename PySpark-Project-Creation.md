@@ -1,3 +1,6 @@
+####
+/home/sm/Downloads/spark-2.4.0-bin-hadoop2.7/bin:/home/sm/Downloads/spark-2.4.0-bin-hadoop2.7/bin:/home/sm/Downloads/spark-2.4.0-bin-hadoop2.7/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/usr/lib/jvm/java-8-oracle/bin:/usr/lib/jvm/java-8-oracle/db/bin:/usr/lib/jvm/java-8-oracle/jre/bin
+
 #### Java Installation
 * sudo add-apt-repository ppa:webupd8team/java
 * sudo apt update; sudo apt install oracle-java8-installer

@@ -1,0 +1,5 @@
+### Java Installation
+1. sudo apt-get install software-properties-common
+2. sudo add-apt-repository ppa:webupd8team/java
+3. sudo apt-get update
+4. sudo apt-get install oracle-java8-installer

@@ -8,5 +8,6 @@
 1. tar -xvf spark ...
 
 ### Set Path
+0. vim ~/.bashrc, add the below commands
 1. export SPARK_HOME=/home/sm/Downloads/spark-2.4.0-bin-hadoop2.7
 2. export PATH=$SPARK_HOME/bin:$PATH

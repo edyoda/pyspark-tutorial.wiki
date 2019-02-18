@@ -13,4 +13,4 @@
 2. export PATH=$SPARK_HOME/bin:$PATH
 
 ### Install Python
-1. sudo apt-get install python3.6
+1. sudo apt-get install python

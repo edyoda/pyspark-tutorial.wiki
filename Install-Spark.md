@@ -6,3 +6,7 @@
 
 ### Download latest version of spark
 1. tar -xvf spark ...
+
+### Set Path
+1. export SPARK_HOME=/home/sm/Downloads/spark-2.4.0-bin-hadoop2.7
+2. export PATH=$SPARK_HOME/bin:$PATH

@@ -47,8 +47,8 @@
 
 7. mkdir utilities
 8. Copy modules inside it
-9a. sudo apt-get install python3-pip
-9b. pip install setuptools
+* sudo apt-get install python3-pip
+* pip install setuptools
 
 9. In additionalCode execute - python setup.py bdist_egg
 10. This will create dist dir.

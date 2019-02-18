@@ -3,3 +3,6 @@
 2. sudo add-apt-repository ppa:webupd8team/java
 3. sudo apt-get update
 4. sudo apt-get install oracle-java8-installer
+
+### Download latest version of spark
+1. tar -xvf spark ...

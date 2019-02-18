@@ -14,3 +14,4 @@
 
 ### Install Python
 1. sudo apt-get install python
+2. alias python=python3

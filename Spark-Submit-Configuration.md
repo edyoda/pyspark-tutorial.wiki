@@ -34,3 +34,6 @@ In addition, when submitting to a YARN cluster you can specify:
 
 * --num-executors: Parameter that specifies how many executor machines to request for the job. If dynamic allocation is enabled, the initial number of executors will be at least the number specified.
 Now that we have discussed all the parameters it is time to put it into practice.
+
+* On EMR
+spark-submit --deploy-mode cluster  --master yarn --conf spark.yarn.submit.waitAppCompletion=false  --num-executors 2 --executor-cores 2 --executor-memory 2g --py-files Titanic_Survival_Prediction-0.1.dev0-py2.7.egg  entry.py

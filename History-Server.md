@@ -1,2 +1,2 @@
-spark.eventLog.enabled           true
-spark.eventLog.dir               /tmp/spark-events
+* spark.eventLog.enabled           true
+* spark.eventLog.dir               /tmp/spark-events

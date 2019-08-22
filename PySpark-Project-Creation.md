@@ -7,7 +7,7 @@
 * sudo apt install oracle-java8-installer
 
 #### bashrc
-* export SPARK_HOME=/home/zekelabs-user/packages/spark-2.4.0-bin-hadoop2.7
+* export SPARK_HOME=/home/zekelabs-user/Downloads/spark-2.4.0-bin-hadoop2.7
 * export PATH=$SPARK_HOME/bin:$PATH
 
 1. Create Project directory

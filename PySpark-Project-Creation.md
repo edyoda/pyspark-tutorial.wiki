@@ -9,6 +9,7 @@
 #### bashrc
 * export SPARK_HOME=/home/zekelabs-user/Downloads/spark-2.4.3-bin-hadoop2.7
 * export PATH=$SPARK_HOME/bin:$PATH
+* export PYSPARK_PYTHON=python3
 
 1. Create Project directory
 2. Copy launch_spark_submit script here ( Required if notebook also running on same spark )
